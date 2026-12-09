@@ -1,5 +1,3 @@
-# EmiliBlL
-Github Hero section 
 # 💫 About Me:
 Hey there! 👋<br><br>I'm Emilie, a UX Designer/Product Designer based in Berlin.<br><br>I design and code ideas I have. If I have an idea, chances are I'll build it.<br><br>Currently building: A Fighting Fantasy, a browser text adventure (let's see where it ends 😄)<br><br>Fun facts:<br>- I like playing MTG & board games<br>- I run every second day<br>- I also have a degree in textile design & handcraft, and know a lot about color theory<br>- My favorite design era is Bauhaus
 
